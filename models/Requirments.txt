@@ -1,0 +1,12 @@
+version 3.11.14
+pip install opencv-python
+pip install keras
+pip install tensorflow
+pip install numpy
+pip install matplotlib
+pip install mutagen
+pip install gTTs
+pip install pyglet
+pip install pygame
+pip install pywhatkit
+pip install geopy

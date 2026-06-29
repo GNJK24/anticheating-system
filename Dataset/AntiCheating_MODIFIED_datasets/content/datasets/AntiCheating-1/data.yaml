@@ -1,0 +1,17 @@
+names:
+- Back
+- Cheat_Exchange
+- Front
+- Left
+- Normal
+- Right
+nc: 6
+roboflow:
+  license: CC BY 4.0
+  project: anticheating-cubek
+  url: https://universe.roboflow.com/anticheating/anticheating-cubek/dataset/1
+  version: 1
+  workspace: anticheating
+test: ../test/images
+train: ../train/images
+val: ../valid/images
